@@ -52,7 +52,7 @@ class Student {
         return total / 3;
     }
 
-    // تحديد التقدير (حسب التقسيمة الجديدة)
+    // تحديد التقدير
     getGradeStatus() {
         let avg = this.calculateAverage();
         
@@ -65,7 +65,7 @@ class Student {
         } else if (avg >= 50) {
             return "مقبول";
         } else if (avg >= 40 && avg <= 49.9) {
-            return "متعثر"; // دول اللي لجنة الرأفة هتظبطهم
+            return "متعثر";
         } else {
             return "راسب";
         }
@@ -101,7 +101,6 @@ function displayStudents() {
         let avg = student.calculateAverage().toFixed(2);
         let status = student.getGradeStatus();
         
-        // لو متعثر نغير لون الكارت
         let cssClass = (status === "متعثر") ? "student-item weak" : "student-item";
 
         html += `
@@ -159,7 +158,8 @@ committeeBtn.addEventListener("click", function() {
     });
 
     if (weakStudents.length === 0) {
-        reportDiv.innerHTML = "<div class='alert alert-success'>الحمد لله، مفيش طلاب متعثرين!</div>";
+        // التعديل هنا: غيرنا الرسالة
+        reportDiv.innerHTML = "<div class='alert alert-success'>لا يوجد طلاب متعثرين حالياً.</div>";
         return;
     }
 
