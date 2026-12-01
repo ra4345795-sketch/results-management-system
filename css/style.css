@@ -1,47 +1,47 @@
-/* تغيير خلفية الصفحة للأبيض */
 body {
     font-family: 'Segoe UI', Tahoma, sans-serif;
     background-color: #ffffff !important; 
 }
 
-/* تنسيق الكروت بلمسة موف وبنكي */
 .card {
-    border: 1px solid #e0b0d5; /* حدود بلون موف فاتح */
+    border: 1px solid #e0b0d5; 
     border-radius: 12px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
 }
 
-/* الهيدر بتاع الكروت (البنكي بدرجاته) */
-.card-header.bg-primary {
-    background: linear-gradient(135deg, #800020, #5c0017) !important; /* تدرج بنكي غامق جداً */
-    color: #ffffff !important;
-}
-.card-header.bg-info {
-    background: linear-gradient(135deg, #800020, #5c0017) !important; 
-    color: #ffffff !important;
-}
-.card-header.bg-dark {
-    background: linear-gradient(135deg, #4a0012, #6b001a) !important; /* بنكي غامق أكتر للتقرير */
-    color: #ffffff !important;
+/* ألوان الهيدرز المخصصة */
+.my-header {
+    background: linear-gradient(135deg, #5c0017, #800020) !important; /* بنكي غامق جداً */
+    color: white !important;
+    font-weight: bold;
 }
 
-/* تنسيق عناصر الطلاب */
+.my-header-movef {
+    background: linear-gradient(135deg, #dda0dd, #c38cc3) !important; /* موف */
+    color: #4a0e2e !important;
+    font-weight: bold;
+}
+
+.my-header-dark {
+    background: linear-gradient(135deg, #4a0012, #6b001a) !important; /* بنكي غامق أكتر */
+    color: white !important;
+    font-weight: bold;
+}
+
 .student-item {
     padding: 10px 15px;
-    background: #fdf5fa; /* أبيض بلمسة موف خفيفة جداً */
-    border-right: 5px solid #dda0dd; /* خط موف */
+    background: #fdf5fa; 
+    border-right: 5px solid #dda0dd; 
     border-radius: 6px;
     margin-bottom: 10px;
     color: #333;
 }
 
-/* الطالب المتعثر (اللون البنكي الفاتح) */
 .student-item.weak {
-    background: #fce4ec; /* وردي/بنكي فاتح */
-    border-right-color: #800020; /* خط بنكي غامق */
+    background: #fce4ec; 
+    border-right-color: #800020; 
 }
 
-/* تنسيق التقرير */
 .report-item {
     padding: 12px;
     background: #fdf5fa;
@@ -50,9 +50,8 @@ body {
     border: 1px solid #e0b0d5;
 }
 
-/* الأزرار (بنكي وموف) */
 .btn-success {
-    background-color: #800020 !important; /* بنكي */
+    background-color: #800020 !important; 
     border-color: #800020 !important;
     color: white !important;
 }
@@ -61,9 +60,9 @@ body {
 }
 
 .btn-warning {
-    background-color: #dda0dd !important; /* موف */
+    background-color: #dda0dd !important; 
     border-color: #dda0dd !important;
-    color: #4a0e2e !important; /* كلام موف غامق */
+    color: #4a0e2e !important; 
     font-weight: bold;
 }
 .btn-warning:hover {
