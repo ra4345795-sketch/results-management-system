@@ -1,45 +1,36 @@
 body {
     font-family: 'Segoe UI', Tahoma, sans-serif;
-    background-color: #ffffff !important; 
+    background-color: #ffffff !important;
 }
 
 .card {
-    border: 1px solid #e0b0d5; 
+    border: 1px solid #e0b0d5;
     border-radius: 12px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
 }
 
-/* ألوان الهيدرز المخصصة */
-.my-header {
-    background: linear-gradient(135deg, #5c0017, #800020) !important; /* بنكي غامق جداً */
-    color: white !important;
+/* هذا هو الجزء اللي بيجبر اللون البنكي الغامق يظهر */
+.card-header.bg-primary,
+.card-header.bg-info,
+.card-header.bg-dark {
+    background: linear-gradient(135deg, #6b001a, #a5001e) !important; /* بنكي غامق جداً */
+    color: #ffffff !important;
     font-weight: bold;
 }
 
-.my-header-movef {
-    background: linear-gradient(135deg, #dda0dd, #c38cc3) !important; /* موف */
-    color: #4a0e2e !important;
-    font-weight: bold;
-}
-
-.my-header-dark {
-    background: linear-gradient(135deg, #4a0012, #6b001a) !important; /* بنكي غامق أكتر */
-    color: white !important;
-    font-weight: bold;
-}
-
+/* تنسيق الطلاب */
 .student-item {
     padding: 10px 15px;
-    background: #fdf5fa; 
-    border-right: 5px solid #dda0dd; 
+    background: #fdf5fa;
+    border-right: 5px solid #dda0dd;
     border-radius: 6px;
     margin-bottom: 10px;
     color: #333;
 }
 
 .student-item.weak {
-    background: #fce4ec; 
-    border-right-color: #800020; 
+    background: #fce4ec;
+    border-right-color: #800020;
 }
 
 .report-item {
@@ -50,8 +41,9 @@ body {
     border: 1px solid #e0b0d5;
 }
 
+/* الأزرار */
 .btn-success {
-    background-color: #800020 !important; 
+    background-color: #800020 !important;
     border-color: #800020 !important;
     color: white !important;
 }
@@ -60,9 +52,9 @@ body {
 }
 
 .btn-warning {
-    background-color: #dda0dd !important; 
+    background-color: #dda0dd !important;
     border-color: #dda0dd !important;
-    color: #4a0e2e !important; 
+    color: #4a0e2e !important;
     font-weight: bold;
 }
 .btn-warning:hover {
