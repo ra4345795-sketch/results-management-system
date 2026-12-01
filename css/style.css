@@ -1,0 +1,71 @@
+/* تغيير خلفية الصفحة للأبيض */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #ffffff !important; 
+}
+
+/* تنسيق الكروت بلمسة موف وبنكي */
+.card {
+    border: 1px solid #e0b0d5; /* حدود بلون موف فاتح */
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* الهيدر بتاع الكروت (البنكي بدرجاته) */
+.card-header.bg-primary {
+    background: linear-gradient(135deg, #800020, #a52a2a) !important; /* تدرج بنكي غامق */
+    color: #ffffff !important;
+}
+.card-header.bg-info {
+    background: linear-gradient(135deg, #800020, #a52a2a) !important;
+    color: #ffffff !important;
+}
+.card-header.bg-dark {
+    background: linear-gradient(135deg, #4a0e2e, #800020) !important; /* موف غامق مع بنكي */
+    color: #ffffff !important;
+}
+
+/* تنسيق عناصر الطلاب */
+.student-item {
+    padding: 10px 15px;
+    background: #fdf5fa; /* أبيض بلمسة موف خفيفة جداً */
+    border-right: 5px solid #dda0dd; /* خط موف */
+    border-radius: 6px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* الطالب المتعثر (اللون البنكي الفاتح) */
+.student-item.weak {
+    background: #fce4ec; /* وردي/بنكي فاتح */
+    border-right-color: #800020; /* خط بنكي غامق */
+}
+
+/* تنسيق التقرير */
+.report-item {
+    padding: 12px;
+    background: #fdf5fa;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    border: 1px solid #e0b0d5;
+}
+
+/* الأزرار (بنكي وموف) */
+.btn-success {
+    background-color: #800020 !important; /* بنكي */
+    border-color: #800020 !important;
+    color: white !important;
+}
+.btn-success:hover {
+    background-color: #5c0017 !important;
+}
+
+.btn-warning {
+    background-color: #dda0dd !important; /* موف */
+    border-color: #dda0dd !important;
+    color: #4a0e2e !important; /* كلام موف غامق */
+    font-weight: bold;
+}
+.btn-warning:hover {
+    background-color: #c38cc3 !important;
+  }
